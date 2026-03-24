@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>최민규 | 온라인사업</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: {
+              950: '#0a0a0a',
+              900: '#111111',
+              800: '#1a1a1a',
+              700: '#242424',
+              600: '#2e2e2e',
+              500: '#3a3a3a',
+              400: '#555555',
+            },
+            accent: {
+              orange: '#e8743b',
+              amber: '#d4a843',
+              warm: '#c4956a',
+              light: '#f5e6d3',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark-950 text-white font-sans">
+
+  <!-- Header / Navigation -->
+  <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#hero" class="text-2xl font-bold text-white tracking-tight font-display">
+        <span class="text-accent-orange">M</span>inkyu
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#about" class="nav-link">소개</a></li>
+        <li><a href="#skills" class="nav-link">기술</a></li>
+        <li><a href="#projects" class="nav-link">프로젝트</a></li>
+        <li><a href="#contact" class="nav-link">연락처</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="메뉴 열기">
+        <span class="menu-bar w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span class="menu-bar w-6 h-0.5 bg-white transition-all duration-300"></span>
+        <span class="menu-bar w-6 h-0.5 bg-white transition-all duration-300"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="md:hidden hidden bg-dark-900/95 backdrop-blur-md border-t border-white/5">
+      <ul class="flex flex-col items-center gap-4 py-6">
+        <li><a href="#about" class="mobile-nav-link">소개</a></li>
+        <li><a href="#skills" class="mobile-nav-link">기술</a></li>
+        <li><a href="#projects" class="mobile-nav-link">프로젝트</a></li>
+        <li><a href="#contact" class="mobile-nav-link">연락처</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+    <!-- Background blobs -->
+    <div class="absolute inset-0">
+      <div class="absolute top-20 right-20 w-[500px] h-[500px] bg-accent-orange/8 rounded-full blur-[120px] animate-float"></div>
+      <div class="absolute bottom-10 left-10 w-[400px] h-[400px] bg-accent-amber/6 rounded-full blur-[100px] animate-float-delay"></div>
+      <div class="absolute top-1/2 left-1/3 w-[300px] h-[300px] bg-accent-warm/5 rounded-full blur-[80px] animate-float"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-6">
+      <div class="fade-in">
+        <div class="w-36 h-36 mx-auto mb-10 rounded-full bg-dark-700 border-2 border-accent-orange/30 flex items-center justify-center text-5xl font-black text-accent-orange shadow-2xl shadow-accent-orange/10">
+          최
+        </div>
+        <p class="text-accent-orange font-medium tracking-[0.3em] uppercase text-sm mb-4">Online Business</p>
+        <h1 class="text-6xl md:text-8xl font-black text-white mb-6 tracking-tight leading-none">
+          최민규
+        </h1>
+        <p class="text-lg md:text-xl text-gray-400 mb-12 max-w-lg mx-auto leading-relaxed">
+          쇼핑몰 온라인사업을 운영하는<br class="hidden md:block"> 아부지입니다
+        </p>
+        <div class="flex gap-4 justify-center flex-wrap">
+          <a href="#projects" class="px-8 py-3.5 bg-accent-orange text-dark-950 font-semibold rounded-full hover:bg-accent-amber transition-all duration-300 shadow-lg shadow-accent-orange/20 hover:shadow-accent-orange/40 hover:-translate-y-0.5">
+            프로젝트 보기
+          </a>
+          <a href="#contact" class="px-8 py-3.5 border border-white/20 text-white font-semibold rounded-full hover:bg-white/5 hover:border-white/40 transition-all duration-300">
+            연락하기
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="w-5 h-5 text-white/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-28 px-6 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-950 via-dark-900 to-dark-950"></div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="fade-in">
+        <h2 class="section-title">소개</h2>
+        <div class="dark-card p-8 md:p-12">
+          <div class="flex flex-col md:flex-row gap-10 items-center">
+            <div class="w-48 h-48 rounded-2xl bg-gradient-to-br from-dark-600 to-dark-700 border border-accent-orange/20 flex items-center justify-center flex-shrink-0 shadow-2xl shadow-black/40">
+              <span class="text-7xl">💼</span>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold text-white mb-4">안녕하세요, 최민규입니다</h3>
+              <p class="text-gray-400 leading-relaxed text-lg mb-4">
+                쇼핑몰 온라인사업을 운영하고 있는 아부지입니다.
+                웹 기술을 활용하여 더 나은 온라인 비즈니스를 만들어가고 있습니다.
+              </p>
+              <p class="text-gray-500 leading-relaxed">
+                HTML, CSS, JavaScript를 기반으로 효율적이고 사용자 친화적인
+                웹 경험을 제공하는 것을 목표로 하고 있습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-28 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="fade-in">
+        <h2 class="section-title">기술 스택</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- HTML -->
+          <div class="skill-card group">
+            <div class="w-14 h-14 rounded-xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center mb-5 group-hover:bg-orange-500/20 transition-all duration-300">
+              <svg class="w-7 h-7 text-orange-400" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.014-.004.071-.757.071-.757.022-.215H7.935l.657 7.46h7.995l-.329 3.63-3.258.878-3.258-.878-.21-2.632H7.465l.371 4.795L11.998 20l4.184-1.247 1.047-11.003H8.531z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">HTML5</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">시맨틱 마크업과 접근성을 고려한 웹 구조 설계</p>
+          </div>
+
+          <!-- CSS -->
+          <div class="skill-card group">
+            <div class="w-14 h-14 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center mb-5 group-hover:bg-blue-500/20 transition-all duration-300">
+              <svg class="w-7 h-7 text-blue-400" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.002l5.355-1.12.294-3.369.387-4.37.09-.927z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">CSS3</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">반응형 디자인과 모던 레이아웃, 애니메이션 구현</p>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-card group">
+            <div class="w-14 h-14 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center mb-5 group-hover:bg-yellow-500/20 transition-all duration-300">
+              <svg class="w-7 h-7 text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">JavaScript</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">동적 인터랙션과 비즈니스 로직 구현</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-28 px-6 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-950 via-dark-900 to-dark-950"></div>
+    <div class="max-w-5xl mx-auto relative z-10">
+      <div class="fade-in">
+        <h2 class="section-title">프로젝트</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Project 1 -->
+          <div class="project-card group">
+            <div class="h-52 bg-gradient-to-br from-accent-orange/20 to-accent-amber/10 flex items-center justify-center overflow-hidden border-b border-white/5">
+              <span class="text-6xl group-hover:scale-110 transition-transform duration-500">🛒</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-white mb-2">쇼핑몰 플랫폼</h3>
+              <p class="text-gray-500 text-sm mb-4 leading-relaxed">사용자 친화적인 온라인 쇼핑몰 구축 프로젝트</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card group">
+            <div class="h-52 bg-gradient-to-br from-blue-500/15 to-blue-600/5 flex items-center justify-center overflow-hidden border-b border-white/5">
+              <span class="text-6xl group-hover:scale-110 transition-transform duration-500">📊</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-white mb-2">매출 대시보드</h3>
+              <p class="text-gray-500 text-sm mb-4 leading-relaxed">실시간 매출 현황을 한눈에 확인하는 대시보드</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Chart.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card group">
+            <div class="h-52 bg-gradient-to-br from-accent-warm/15 to-accent-warm/5 flex items-center justify-center overflow-hidden border-b border-white/5">
+              <span class="text-6xl group-hover:scale-110 transition-transform duration-500">📱</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-white mb-2">반응형 랜딩페이지</h3>
+              <p class="text-gray-500 text-sm mb-4 leading-relaxed">모바일 최적화된 제품 소개 랜딩페이지</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">HTML</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">JS</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-28 px-6">
+    <div class="max-w-2xl mx-auto">
+      <div class="fade-in">
+        <h2 class="section-title">연락처</h2>
+        <div class="dark-card p-8 md:p-12 text-center">
+          <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-accent-orange/10 border border-accent-orange/20 flex items-center justify-center">
+            <svg class="w-8 h-8 text-accent-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">함께 일해보고 싶으신가요?</h3>
+          <p class="text-gray-500 mb-8">언제든 편하게 연락주세요!</p>
+          <a href="mailto:sxplazuli83@gmail.com" class="inline-flex items-center gap-3 px-8 py-4 bg-accent-orange text-dark-950 font-semibold rounded-full hover:bg-accent-amber hover:shadow-xl hover:shadow-accent-orange/20 hover:-translate-y-0.5 transition-all duration-300">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            sxplazuli83@gmail.com
+          </a>
+
+          <form id="contact-form" class="mt-10 text-left space-y-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-gray-400 mb-2">이름</label>
+              <input type="text" id="name" name="name" required
+                class="w-full px-4 py-3 rounded-xl bg-dark-700 border border-white/10 text-white placeholder-gray-600 focus:border-accent-orange/50 focus:ring-2 focus:ring-accent-orange/10 outline-none transition-all">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-400 mb-2">이메일</label>
+              <input type="email" id="email" name="email" required
+                class="w-full px-4 py-3 rounded-xl bg-dark-700 border border-white/10 text-white placeholder-gray-600 focus:border-accent-orange/50 focus:ring-2 focus:ring-accent-orange/10 outline-none transition-all">
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-gray-400 mb-2">메시지</label>
+              <textarea id="message" name="message" rows="4" required
+                class="w-full px-4 py-3 rounded-xl bg-dark-700 border border-white/10 text-white placeholder-gray-600 focus:border-accent-orange/50 focus:ring-2 focus:ring-accent-orange/10 outline-none transition-all resize-none"></textarea>
+            </div>
+            <button type="submit"
+              class="w-full py-3.5 bg-accent-orange text-dark-950 font-semibold rounded-xl hover:bg-accent-amber hover:shadow-lg hover:shadow-accent-orange/20 transition-all duration-300">
+              메시지 보내기
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-white/5 text-center">
+    <p class="text-gray-600 text-sm">&copy; 2026 최민규. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
